@@ -1,0 +1,20 @@
+[
+  {
+    "nome": "Drake",
+    "imagem": "/images/drake.jpg",
+    "descricao": "Headliner internacional convidado para o momento principal da gala.",
+    "dataHora": "28 de março, 01:00"
+  },
+  {
+    "nome": "Lil Baby",
+    "imagem": "/images/lilbaby.jpg",
+    "descricao": "Atuação esperada pelo público na fase final da noite do evento.",
+    "dataHora": "28 de março, 00:30"
+  },
+  {
+    "nome": "Barbara Bandeira",
+    "imagem": "/images/barbara.jpg",
+    "descricao": "Artista portuguesa em destaque na abertura da programação musical.",
+    "dataHora": "28 de março, 22:30"
+  }
+]
